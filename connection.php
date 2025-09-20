@@ -1,8 +1,8 @@
 <?php
-    $servername = "127.0.0.1:3307"; 
-    $username = "root";
-    $password = "";
-    $dbname = "to_do";
+    $servername = "localhost"; 
+    $username = "todouser";
+    $password = "susmi2@@1";
+    $dbname = "todo_app";
 
     
     $conn = new mysqli($servername, $username, $password, $dbname);
